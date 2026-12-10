@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韓國行程 2027/01/06 – 01/23</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --card2:#1e222b; --line:#2a2f3a;
+    --txt:#e8ebf0; --dim:#9aa3b2; --accent:#6ea8fe; --warn:#ffb454;
+    --ok:#5dd39e; --hot:#ff6b6b;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px; margin:0 auto; padding:24px 18px 80px}
+  header{margin-bottom:8px}
+  h1{font-size:26px; margin:0 0 6px; letter-spacing:-.3px}
+  .sub{color:var(--dim); font-size:14px}
+  .banner{
+    margin:18px 0 26px; padding:14px 16px; border-radius:12px;
+    background:linear-gradient(135deg,#1d2433,#1a1f2b); border:1px solid var(--line);
+    font-size:14px;
+  }
+  .banner b{color:var(--warn)}
+  h2{font-size:18px; margin:34px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line)}
+  /* timeline */
+  .day{display:flex; gap:14px; margin-bottom:14px}
+  .day .date{
+    flex:0 0 74px; text-align:center; padding-top:2px;
+  }
+  .day .date .d{font-size:19px; font-weight:700; line-height:1.1}
+  .day .date .w{font-size:11px; color:var(--dim); margin-top:2px}
+  .day .body{
+    flex:1; background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:12px 14px;
+  }
+  .day .body h3{margin:0 0 6px; font-size:15px; font-weight:600}
+  .day .body p{margin:4px 0; font-size:14px; color:#cfd5e0}
+  .tag{
+    display:inline-block; font-size:11px; padding:2px 8px; border-radius:99px;
+    background:#243040; color:var(--accent); margin-right:6px; vertical-align:1px;
+  }
+  .tag.stay{background:#2a2a1c; color:var(--warn)}
+  .tag.fly{background:#1f2a3a; color:#7cc4ff}
+  .tag.move{background:#1f2f28; color:var(--ok)}
+  /* hotel cards */
+  .hotel{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:16px; margin-bottom:14px;
+  }
+  .hotel h3{margin:0 0 4px; font-size:16px}
+  .hotel .dates{color:var(--accent); font-size:13px; margin-bottom:10px}
+  .kv{display:grid; grid-template-columns:78px 1fr; gap:6px 10px; font-size:13.5px}
+  .kv dt{color:var(--dim)}
+  .kv dd{margin:0; word-break:break-word}
+  .kv dd.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; letter-spacing:.2px}
+  .btn{
+    display:inline-block; margin-top:12px; padding:8px 14px; border-radius:9px;
+    background:#22304a; color:#a9c7ff; text-decoration:none; font-size:13px;
+    border:1px solid #2e405e;
+  }
+  .btn:active{opacity:.7}
+  .warnbox{
+    margin-top:12px; padding:10px 12px; border-radius:9px; font-size:13px;
+    background:#2e2416; border:1px solid #4a3818; color:#ffcf8b;
+  }
+  /* table */
+  table{width:100%; border-collapse:collapse; font-size:13.5px; margin-top:6px}
+  th,td{padding:9px 8px; border-bottom:1px solid var(--line); text-align:left}
+  th{color:var(--dim); font-weight:500; font-size:12px}
+  td.mono{font-family:ui-monospace,Menlo,monospace; font-size:12.5px}
+  .foot{margin-top:40px; font-size:12px; color:#6b7382; text-align:center}
+  @media(max-width:520px){
+    .kv{grid-template-columns:70px 1fr}
+    h1{font-size:22px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>韓國行程 2027/01/06 – 01/23</h1>
+  <div class="sub">首爾 → 浦項 → 慶州 → 釜山 → 濟州 → 釜山 → 台北</div>
+</header>
+
+<div class="banner">
+  ⏰ <b>所有時間都是「韓國時間（KST, UTC+9）」，比台灣快 1 小時。</b><br>
+  只有機票起飛／抵達會另外標註，看到「台灣時間」才是台灣的鐘。<br>
+  📌 訂單號、PIN 碼請勿外流（本頁放在公開的 GitHub Pages，只寫了必要資訊）。
+</div>
+
+<h2>機票</h2>
+<table>
+  <tr><th>日期</th><th>航段</th><th>時間</th><th>航班</th></tr>
+  <tr><td>1/6（三）</td><td>台北松山 TSA → 首爾金浦 GMP</td><td class="mono">14:05 → 17:30</td><td>泰瑞 TW068</td></tr>
+  <tr><td>1/14（四）</td><td>釜山金海 PUS → 濟州 CJU</td><td class="mono">16:20 → 17:25</td><td>釜山航空 BX8959</td></tr>
+  <tr><td>1/19（二）</td><td>濟州 CJU → 釜山金海 PUS</td><td class="mono">11:30 → 12:30</td><td>真航空 LJ762</td></tr>
+  <tr><td>1/23（六）</td><td>釜山金海 PUS → 台北桃園 TPE</td><td class="mono">22:00 → 23:50</td><td>濟州航空 7C6163</td></tr>
+</table>
+
+<h2>每日行程</h2>
+
+<div class="day">
+  <div class="date"><div class="d">1/6</div><div class="w">週三</div></div>
+  <div class="body">
+    <h3><span class="tag fly">飛機</span>台北 → 首爾</h3>
+    <p>14:05（台灣時間）松山 T1 起飛 → 17:30（韓國時間）金浦落地</p>
+    <p>金浦 → 地鐵 5／9 號線 → 市區約 30 分鐘</p>
+    <p><span class="tag stay">住</span>Lazy Cube（弘大）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/7</div><div class="w">週四</div></div>
+  <div class="body">
+    <h3>首爾一整天</h3>
+    <p>自由安排</p>
+    <p><span class="tag stay">住</span>Lazy Cube（弘大）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/8</div><div class="w">週五</div></div>
+  <div class="body">
+    <h3><span class="tag move">移動</span>首爾 → 浦項</h3>
+    <p>11:00 前退房 → KTX-Eum 東海線（約 2.5–3 小時，可能於慶州轉乘）</p>
+    <p><b>當場買票</b>；務必在 <b>21:00 前</b>抵達浦項住宿 check-in</p>
+    <p><span class="tag stay">住</span>世界之家（浦項）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/9</div><div class="w">週六</div></div>
+  <div class="body">
+    <h3>浦項一整天</h3>
+    <p>迎日台日出 · 虎尾串半島 · 竹島市場吃螃蟹 · Space Walk</p>
+    <p><span class="tag stay">住</span>世界之家（浦項）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/10</div><div class="w">週日</div></div>
+  <div class="body">
+    <h3><span class="tag move">移動</span>浦項 → 慶州</h3>
+    <p>11:00 前退房 → 火車約 24 分鐘 → 下午開始逛</p>
+    <p>16:00 才能入住，早到先寄放行李</p>
+    <p><span class="tag stay">住</span>宅遜迷你酒店（慶州）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/11</div><div class="w">週一</div></div>
+  <div class="body">
+    <h3>慶州一整天</h3>
+    <p>市區古蹟圈：大陵苑 · 瞻星台 · 東宮與月池（夜景）· 皇理團路</p>
+    <p><span class="tag stay">住</span>宅遜迷你酒店（慶州）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/12</div><div class="w">週二</div></div>
+  <div class="body">
+    <h3>慶州一整天</h3>
+    <p>佛國寺 + 石窟庵（世界遺產，半天）· 或南山／良洞村</p>
+    <p><span class="tag stay">住</span>宅遜迷你酒店（慶州）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/13</div><div class="w">週三</div></div>
+  <div class="body">
+    <h3><span class="tag move">移動</span>慶州 → 釜山</h3>
+    <p>11:00 前退房 → KTX 到釜山站 → 地鐵到西面</p>
+    <p><span class="tag stay">住</span>Stay Busan-gil（西面）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/14</div><div class="w">週四</div></div>
+  <div class="body">
+    <h3><span class="tag fly">飛機</span>釜山 → 濟州（實驗室會合）</h3>
+    <p>11:00 前退房 → 約 12:45–13:20 出發去金海機場（40–50 分鐘）</p>
+    <p>16:20 起飛 → 17:25 抵達濟州</p>
+    <p><span class="tag stay">住</span>實驗室安排（需確認）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/15<br>–1/18</div><div class="w">濟州</div></div>
+  <div class="body">
+    <h3>濟州（跟實驗室）</h3>
+    <p>跟團體行動</p>
+    <p><span class="tag stay">住</span>實驗室安排</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/19</div><div class="w">週二</div></div>
+  <div class="body">
+    <h3><span class="tag fly">飛機</span>濟州 → 釜山</h3>
+    <p>11:30 起飛 → 12:30 抵達金海</p>
+    <p>建議 09:30–10:00 到濟州機場（冬天易起霧）</p>
+    <p><span class="tag stay">住</span>實驗室安排（需確認）</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/20<br>–1/22</div><div class="w">釜山</div></div>
+  <div class="body">
+    <h3>釜山（跟實驗室）</h3>
+    <p>跟團體行動</p>
+    <p><span class="tag stay">住</span>實驗室安排</p>
+  </div>
+</div>
+
+<div class="day">
+  <div class="date"><div class="d">1/23</div><div class="w">週六</div></div>
+  <div class="body">
+    <h3><span class="tag fly">飛機</span>釜山 → 台北</h3>
+    <p>22:00 起飛 → 23:50（台灣時間）桃園落地</p>
+    <p>建議 19:00–19:30 到機場；先想好回高雄／台北的交通</p>
+  </div>
+</div>
+
+<h2>住宿詳細</h2>
+
+<div class="hotel">
+  <h3>首爾 · Lazy Cube</h3>
+  <div class="dates">1/6 → 1/8　2 晚</div>
+  <dl class="kv">
+    <dt>韓文地址</dt><dd>서울 마포구 동교로 178</dd>
+    <dt>英文地址</dt><dd>178 Donggyo-ro, Mapo-gu, Seoul 03995</dd>
+    <dt>電話</dt><dd class="mono">+82-10-3515-0178</dd>
+    <dt>Check-in</dt><dd>15:00 後（韓國時間）</dd>
+    <dt>Check-out</dt><dd>11:00 前（韓國時間）</dd>
+    <dt>房型</dt><dd>單人膠囊床位（混合宿舍，共用衛浴）</dd>
+    <dt>費用</dt><dd>TWD 4,582</dd>
+    <dt>免費取消</dt><dd>2026/12/23 23:59 前</dd>
+  </dl>
+  <a class="btn" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%20178" target="_blank" rel="noopener">Naver Map 開啟 →</a>
+</div>
+
+<div class="hotel">
+  <h3>浦項 · 世界之家</h3>
+  <div class="dates">1/8 → 1/10　2 晚</div>
+  <dl class="kv">
+    <dt>韓文地址</dt><dd>경북 포항시 남구 중앙로 162</dd>
+    <dt>英文地址</dt><dd>162 Jungang-ro, Nam-gu, Pohang 37788</dd>
+    <dt>電話</dt><dd class="mono">+82-10-9217-7433</dd>
+    <dt>Check-in</dt><dd>15:00–21:00（韓國時間）</dd>
+    <dt>Check-out</dt><dd>11:00 前（韓國時間）</dd>
+    <dt>房型</dt><dd>Single Room（2–3 樓）</dd>
+    <dt>費用</dt><dd>TWD 3,168</dd>
+    <dt>免費取消</dt><dd>2027/1/7 00:01 前</dd>
+  </dl>
+  <div class="warnbox">⚠️ 訂單註明「入住前必須主動聯絡飯店確認」。1/5 會提醒你傳訊息。</div>
+  <a class="btn" href="https://map.naver.com/p/search/%EA%B2%BD%EB%B6%81%20%ED%8F%AC%ED%95%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC%20%EC%A4%91%EC%95%99%EB%A1%9C%20162" target="_blank" rel="noopener">Naver Map 開啟 →</a>
+</div>
+
+<div class="hotel">
+  <h3>慶州 · 宅遜迷你酒店及旅館</h3>
+  <div class="dates">1/10 → 1/13　3 晚</div>
+  <dl class="kv">
+    <dt>韓文地址</dt><dd>경북 경주시 태종로699번길 24, 노서동</dd>
+    <dt>英文地址</dt><dd>24 Taejong-ro 699beon-gil, Noseo-dong, Gyeongju 38157</dd>
+    <dt>電話</dt><dd class="mono">+82-54-745-3232</dd>
+    <dt>Check-in</dt><dd>16:00–23:00（韓國時間）</dd>
+    <dt>Check-out</dt><dd>08:00–11:00（韓國時間）</dd>
+    <dt>房型</dt><dd>標準雙人間（無早餐）</dd>
+    <dt>費用</dt><dd>TWD 3,867</dd>
+    <dt>免費取消</dt><dd>2027/1/8 23:59 前</dd>
+  </dl>
+  <div class="warnbox">位置在 Noseo-dong，走路就到陵苑、皇理團路。16:00 才能入住。</div>
+  <a class="btn" href="https://map.naver.com/p/search/%EA%B2%BD%EB%B6%81%20%EA%B2%BD%EC%A3%BC%EC%8B%9C%20%ED%83%9C%EC%A2%85%EB%A1%9C699%EB%B2%88%EA%B8%B8%2024" target="_blank" rel="noopener">Naver Map 開啟 →</a>
+</div>
+
+<div class="hotel">
+  <h3>釜山 · Stay Busan-gil</h3>
+  <div class="dates">1/13 → 1/14　1 晚</div>
+  <dl class="kv">
+    <dt>韓文地址</dt><dd>부산 부산진구 서면문화로53번길 7-3</dd>
+    <dt>英文地址</dt><dd>7-3, Seomyeonmunhwa-ro 53beon-gil, Busanjin-gu, Busan 47255</dd>
+    <dt>電話</dt><dd class="mono">+82-10-2812-0366</dd>
+    <dt>Check-in</dt><dd>15:00 後（韓國時間）</dd>
+    <dt>Check-out</dt><dd>11:00 前（韓國時間）</dd>
+    <dt>房型</dt><dd>單人房</dd>
+    <dt>費用</dt><dd>TWD 957</dd>
+    <dt>免費取消</dt><dd>2027/1/6 23:59 前</dd>
+  </dl>
+  <div class="warnbox">西面站商圈。1/14 到金海機場約 40–50 分鐘（地鐵轉輕軌）。</div>
+  <a class="btn" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EB%B6%80%EC%82%B0%EC%A7%84%EA%B5%AC%20%EC%84%9C%EB%A9%B4%EB%AC%B8%ED%99%94%EB%A1%9C53%EB%B2%88%EA%B8%B8%207-3" target="_blank" rel="noopener">Naver Map 開啟 →</a>
+</div>
+
+<h2>交通備忘</h2>
+<table>
+  <tr><th>路段</th><th>方式</th><th>時間</th></tr>
+  <tr><td>金浦機場 → 首爾市區</td><td>地鐵 5／9 號線</td><td class="mono">約 30 分</td></tr>
+  <tr><td>首爾 → 浦項</td><td>KTX-Eum 東海線（可能於慶州轉乘）</td><td class="mono">2.5–3 小時</td></tr>
+  <tr><td>浦項 → 慶州</td><td>火車</td><td class="mono">約 24 分</td></tr>
+  <tr><td>慶州 → 釜山</td><td>KTX 至釜山站 + 地鐵</td><td class="mono">約 1 小時</td></tr>
+  <tr><td>西面 → 金海機場</td><td>地鐵至沙上 + 輕軌</td><td class="mono">40–50 分</td></tr>
+</table>
+
+<h2>注意事項</h2>
+<div class="hotel">
+  <p style="margin:0 0 8px">🕐 <b>時差</b>：韓國比台灣快 1 小時。手機自動跳，但看行程表要記得。</p>
+  <p style="margin:0 0 8px">🧥 <b>天冷</b>：浦項、慶州海邊體感可能 -10°C。發熱衣、防風外套、手套毛帽、暖暖包（台灣買便宜）。</p>
+  <p style="margin:0 0 8px">🏨 <b>浦項住宿</b>：1/5 要用 Trip.com 傳訊息給飯店確認 check-in。</p>
+  <p style="margin:0">🛄 <b>釜山 4 晚（1/19–1/23）</b>：實驗室安排，需跟同學確認地址。</p>
+</div>
+
+<div class="foot">
+  Rosia 整理　·　最後更新 2026/12/10<br>
+  <span style="opacity:.6">有新的景點資訊時，這個頁面會更新</span>
+</div>
+
+</div>
+</body>
+</html>
